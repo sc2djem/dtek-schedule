@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "status": "ok",
-  "updated_at": "28.11.2026 15:00",
+  "updated_at": "28.11.2026 19:30",
   "today_date": "28.11.2026",
   "tomorrow": null,
   "groups": {
@@ -113,8 +113,8 @@
         "no",
         "no",
         "no",
-        "no",
-        "no",
+        "maybe_first",
+        "yes",
         "yes",
         "yes",
         "yes"
@@ -400,8 +400,8 @@
     "no",
     "no",
     "no",
-    "no",
-    "no",
+    "maybe_first",
+    "yes",
     "yes",
     "yes",
     "yes"
