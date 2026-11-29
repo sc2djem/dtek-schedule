@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "status": "ok",
-  "updated_at": "29.11.2026 09:00",
+  "updated_at": "29.11.2026 10:00",
   "today_date": "29.11.2026",
   "tomorrow": null,
   "groups": {
@@ -191,9 +191,9 @@
         "yes",
         "yes",
         "yes",
-        "no",
-        "no",
-        "maybe_first",
+        "yes",
+        "yes",
+        "yes",
         "yes",
         "yes",
         "yes",
