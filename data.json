@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "status": "ok",
-  "updated_at": "29.11.2026 20:30",
+  "updated_at": "29.11.2026 22:00",
   "today_date": "29.11.2026",
   "tomorrow": {
     "date": "30.11.2026",
@@ -622,7 +622,7 @@
         "yes",
         "no",
         "no",
-        "no",
+        "maybe_first",
         "yes",
         "yes"
       ],
