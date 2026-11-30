@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "status": "ok",
+  "status": "error",
   "updated_at": "30.11.2026 20:30",
   "today_date": "30.11.2026",
   "tomorrow": {
@@ -759,5 +759,8 @@
     "no",
     "no",
     "maybe_first"
-  ]
+  ],
+  "error": "ДТЕК показав сторінку захисту від автоматичних запитів (Incapsula)",
+  "error_since": "30.11.2026 22:01",
+  "error_since_ts": 1796068862
 }
